@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+
+
+
+/* Styles for dark and light themes */
+.dark {
+  background-color: #1a1a1a;
+  color: #e0e0e0;
+}
+.light {
+  background-color: #f3f4f6;
+  color: #1a1a1a;
+}
+
+/* Styles for progress and range inputs */
+input[type="range"]::-webkit-slider-thumb {
+  background: #3b82f6; /* blue-500 */
+  border-radius: 50%;
+  height: 16px;
+  width: 16px;
+}
+input[type="range"] {
+  background: #d1d5db; /* gray-300 */
+  border-radius: 5px;
+  height: 8px;
+}
+progress::-webkit-progress-value {
+  background: #3b82f6;
+  border-radius: 5px;
+}
+progress::-webkit-progress-bar {
+  background: #d1d5db;
+  border-radius: 5px;
+}
+
+/* Styles for canvas and images */
+canvas, img {
+  transition: transform 0.2s ease;
+}
+
+/* General shadow for components */
+.shadow-lg {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
